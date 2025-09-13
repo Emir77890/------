@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta name="google-site-verification" content="ТВОЙ_КОД_ОТ_GOOGLE" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Клининг Компания</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f8fa;
+      color: #333;
+    }
+    header {
+      background: violet;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    h1, h2, h3 {
+      text-align: center;
+    }
+    section {
+      padding: 30px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .form-input {
+      display: block;
+      width: 100%;
+      margin: 10px 0;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    .btn {
+      background: #0077cc;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #005fa3;
+    }
+    .hidden {
+      display: none;
+    }
+    .panel {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 20px;
+      margin-top: 20px;
+    }
+    .request {
+      background: #f0f8ff;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      margin: 10px 0;
+      padding: 10px;
+    }
+    .delete-btn {
+      background: crimson;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .delete-btn:hover {
+      background: darkred;
+    }
+    /* 💻 Стиль для компьютеров (от 601px и выше) */
+@media (min-width: 601px) {
+  body {
+    font-size: 16px;
+  }
+  nav {
+    flex-direction: row;
+  }
+}
+
+/* 📱 Стиль для телефонов (до 600px) */
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+  }
+  nav {
+    flex-direction: column;
+  }
+  nav a {
+    text-align: center;
+    border-bottom: 1px solid #444;
+  }
+}
+.img small {
+  border-top: 50px;
+  width: 98px;
+  height: 98px;
+  border-radius: 20px;
+  font-size: 98px;
+}
+.hhh {
+  border-bottom: 40%;
+  width: 500px;
+}
+  </style>
+</head>
+<body>
+
+<header >
+  <h1>Клининг Компания</h1>
+</header>
+
+<!-- Регистрация -->
+<section id="register">
+  <h2>Регистрация</h2>
+  <input type="text" id="reg-username" class="form-input" placeholder="Никнейм">
+  <input type="text" id="reg-name" class="form-input" placeholder="Ваше имя">
+  <input type="password" id="reg-password" class="form-input" placeholder="Пароль">
+  <button class="btn" onclick="register()">Зарегистрироваться</button>
+  <p id="register-status"></p>
+</section>
+
+<!-- Панель клиента -->
+<section id="user-panel" class="hidden">
+  <h2>Добро пожаловать!</h2>
+  <div class="panel">
+    <img src="c:\Users\Asus\Downloads\shutterstock_567746173.jpg" class="hhh" />
+    <h3>Наши услуги</h3>
+    <h3>Влажная уборка</h3>
+<p>Что входит:</p>
+<p>Протирание всех поверхностей</p>
+<p>Заправить кровати</p>
+<p>Пропылесосить/ подмести</p>
+<p>Помыть полы</p>
+<p>Помыть раковину</p>
+<p>Протиреть Плинтуса мытье: унитазы,раковины</p>
+<p> Вынести мусор</p>
+<p>180тг/ 1 кв метр</p>
+   <h3>Карточка 2</h3>
+<p>Генеральная уборка</p>
+<p>Что входит:</p>
+<p>Протереть все поверхности</p>
+<p>Помыть: раковину,унитазы,окна,зеркала,ванну</p>
+<p>Пропылесосить/ подмести</p>
+<p>Протереть шкафы,плинтуса</p>
+<p>Мытье посуды</p>
+<p>Сложить вещи</p>
+<p>Вынести мусор</p>
+<p>300тг/ 1 кв метр</p>
+      <element class="cardi">
+       <h3>Карточка 3</h3>
+<p>Уборка после ремонта </p>
+<p>Что входит:</p>
+<p> Очистка поверхностей от загрязнения, включая следы клея, побелки, лаков, красок, шпатлевки, цемента и строительной пыли</p>
+<p>Мытье полов,плинтусов</p>
+<p>Мытье подокоников и окон,(изнутри в холодное время года)</p>
+<p>Уборка помещения от строительного мусора</p>
+<p>Вынос мусора</p> 
+<p>350/1кв метр</p>
+      </element>
+      <div class="photo">
+        <h4>Принимаем заявки круглосуточно</h4>
+    <img src="c:\Users\Asus\Downloads\registro.png" class="small" /> 
+    <h4>Обеспечим сохранность вашего имущества</h4>
+    <img src="c:\Users\Asus\Downloads\komp.png"  />  
+    <h4>Вежливые и аккуратные сотрудники</h4>
+    <img src="c:\Users\Asus\Downloads\3.png" />
+    </div>
+  <h5>Качественная уборка от 5000 тг</h5>
+    <h3>Контакты</h3>
+    <p>📞 Номер для связи: <b>+7 (777) 122 4790
+    </b></p>
+
+    <h3>Оставить Отзыв</h3>
+    <input type="text" id="req-name" class="form-input" placeholder="Ваше имя">
+    <textarea id="req-message" class="form-input" placeholder="Комментарий"></textarea>
+    <button class="btn" onclick="sendRequest()">Отправить</button>
+    <p id="req-status"></p>
+  </div>
+  <button class="btn" onclick="logout()">Выйти</button>
+</section>
+
+<!-- Админ-панель -->
+<section id="admin-panel" class="hidden">
+  <h2>Админ-панель</h2>
+  <div class="panel">
+    <h3>Все заявки</h3>
+    <div id="requests-list"></div>
+  </div>
+  <button class="btn" onclick="logout()">Выйти</button>
+</section>
+
+<script>
+  function register() {
+    let username = document.getElementById("reg-username").value.trim();
+    let name = document.getElementById("reg-name").value.trim();
+    let password = document.getElementById("reg-password").value.trim();
+
+    if (!username || !name || !password) {
+      document.getElementById("register-status").innerText = "Заполните все поля!";
+      return;
+    }
+
+    // Если админ
+    if (username === "admin" && password === "123") {
+      document.getElementById("register").classList.add("hidden");
+      document.getElementById("admin-panel").classList.remove("hidden");
+      loadRequests();
+      return;
+    }
+
+
+    // модератор
+if (username === "moder" && password === "123") {
+      document.getElementById("register").classList.add("hidden");
+      document.getElementById("admin-panel").classList.remove("hidden");
+      loadRequests();
+      return;
+    }
+    // Обычный пользователь
+    localStorage.setItem("currentUser", JSON.stringify({username, name, password}));
+    document.getElementById("register").classList.add("hidden");
+    document.getElementById("user-panel").classList.remove("hidden");
+  }
+
+  function sendRequest() {
+    let name = document.getElementById("req-name").value.trim();
+    let phone = document.getElementById("req-phone").value.trim();
+    let message = document.getElementById("req-message").value.trim();
+
+    if (!name || !phone) {
+      document.getElementById("req-status").innerText = "Пожалуйста, заполните имя и телефон!";
+      return;
+    }
+
+    let request = {name, phone, message, date: new Date().toLocaleString()};
+    let requests = JSON.parse(localStorage.getItem("requests")) || [];
+    requests.push(request);
+    localStorage.setItem("requests", JSON.stringify(requests));
+
+    document.getElementById("req-status").innerText = "Заявка успешно отправлена!";
+    document.getElementById("req-name").value = "";
+    document.getElementById("req-phone").value = "";
+    document.getElementById("req-message").value = "";
+  }
+
+  function loadRequests() {
+    let requests = JSON.parse(localStorage.getItem("requests")) || [];
+    let list = document.getElementById("requests-list");
+    list.innerHTML = "";
+    if (requests.length === 0) {
+      list.innerHTML = "<p>Заявок пока нет.</p>";
+    } else {
+      requests.forEach((r, i) => {
+        list.innerHTML += `
+          <div class="request">
+            <b>${r.name}</b> (${r.phone})<br>
+            ${r.message}<br>
+            <small>${r.date}</small><br>
+            <button class="delete-btn" onclick="deleteRequest(${i})">Удалить</button>
+          </div>`;
+      });
+    }
+  }
+
+  function deleteRequest(index) {
+    let requests = JSON.parse(localStorage.getItem("requests")) || [];
+    requests.splice(index, 1);
+    localStorage.setItem("requests", JSON.stringify(requests));
+    loadRequests();
+  }
+
+  function logout() {
+    document.getElementById("register").classList.remove("hidden");
+    document.getElementById("user-panel").classList.add("hidden");
+    document.getElementById("admin-panel").classList.add("hidden");
+    document.getElementById("reg-username").value = "";
+    document.getElementById("reg-name").value = "";
+    document.getElementById("reg-password").value = "";
+  }
+</script>
+
+</body>
+</html>
